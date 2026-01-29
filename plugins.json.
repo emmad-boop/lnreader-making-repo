@@ -1,0 +1,11 @@
+[
+  {
+    "id": "justlightnovels",
+    "name": "Just Light Novels",
+    "site": "https://www.justlightnovels.com",
+    "lang": "en",
+    "version": "1.0.0",
+    "script": "https://raw.githubusercontent.com/emmad-boop/lnreader-plugins/main/plugins/justlightnovels.js",
+    "iconUrl": "https://raw.githubusercontent.com/emmad-boop/lnreader-plugins/main/icons/justlightnovels.png"
+  }
+]
